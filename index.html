@@ -1,0 +1,1771 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ultimate Prints | Precision Printing, Branding & Luxury Souvenirs</title>
+
+  <!-- SEO Metadata -->
+  <meta name="description"
+    content="We prefer living in colors. Ultimate Prints delivers industry-grade commercial printing, high-impact branding, custom apparel, SAV displays, and bespoke luxury event souvenirs.">
+  <meta name="keywords"
+    content="commercial printing, corporate branding, custom apparel, luxury souvenirs, event packaging, signage, SAV, UV flatbed printing, Ultimate Prints">
+  <meta name="author" content="Ultimate Prints">
+
+  <!-- Google Fonts - Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Custom Tailwind Config -->
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            cmyk: {
+              cyan: '#00F2FE',
+              magenta: '#FF0844',
+              yellow: '#FFD200',
+              key: '#090D16'
+            },
+            slate: {
+              950: '#030712',
+            }
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+          boxShadow: {
+            'glow-cyan': '0 0 20px rgba(0, 242, 254, 0.15)',
+            'glow-magenta': '0 0 20px rgba(255, 8, 68, 0.15)',
+            'glow-yellow': '0 0 20px rgba(255, 210, 0, 0.15)',
+            'glow-cmyk': '0 0 35px rgba(0, 242, 254, 0.25)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style type="text/css">
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    /* Custom scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: #030712;
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: #1e293b;
+      border-radius: 4px;
+    }
+
+    ::-webkit-scrollbar-thumb:hover {
+      background: #00F2FE;
+    }
+
+    /* Glow highlights */
+    .cmyk-border-gradient {
+      border: 2px solid transparent;
+      background: linear-gradient(#090d16, #090d16) padding-box,
+        linear-gradient(to right, #00F2FE, #FF0844, #FFD200) border-box;
+    }
+
+    .text-glow {
+      text-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
+    }
+  </style>
+</head>
+
+<body class="bg-slate-950 text-slate-100 overflow-x-hidden relative">
+
+  <!-- Glowing Background Orbs -->
+  <div
+    class="absolute top-10 left-1/4 w-[350px] h-[350px] bg-cmyk-cyan/10 rounded-full blur-[130px] pointer-events-none -z-10 animate-pulse">
+  </div>
+  <div
+    class="absolute top-[800px] right-1/4 w-[400px] h-[400px] bg-cmyk-magenta/10 rounded-full blur-[150px] pointer-events-none -z-10">
+  </div>
+  <div
+    class="absolute bottom-[1000px] left-10 w-[300px] h-[300px] bg-cmyk-yellow/5 rounded-full blur-[120px] pointer-events-none -z-10">
+  </div>
+
+  <!-- STICKY GLASS NAVBAR -->
+  <header
+    class="sticky top-0 z-40 w-full backdrop-blur-md bg-slate-950/70 border-b border-white/10 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+
+      <!-- Brand Logo -->
+      <a href="#" class="flex items-center space-x-3 group">
+        <div class="relative w-8 h-8 flex items-center justify-center">
+          <span
+            class="absolute w-3.5 h-3.5 rounded-full bg-cmyk-cyan/90 top-0 left-0 mix-blend-screen transition-transform duration-300 group-hover:translate-x-0.5"></span>
+          <span
+            class="absolute w-3.5 h-3.5 rounded-full bg-cmyk-magenta/90 top-0 right-0 mix-blend-screen transition-transform duration-300 group-hover:-translate-x-0.5"></span>
+          <span
+            class="absolute w-3.5 h-3.5 rounded-full bg-cmyk-yellow/90 bottom-0 left-0 mix-blend-screen transition-transform duration-300 group-hover:translate-y-0.5"></span>
+          <span class="absolute w-3.5 h-3.5 rounded-full bg-white/90 bottom-0 right-0 mix-blend-screen"></span>
+        </div>
+        <span class="text-xl font-extrabold tracking-tight text-white">
+          Ultimate<span
+            class="text-transparent bg-clip-text bg-gradient-to-r from-cmyk-cyan via-cmyk-magenta to-cmyk-yellow">Prints</span>
+        </span>
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <nav class="hidden md:flex space-x-8 text-sm font-semibold tracking-wide text-slate-300">
+        <a href="#services" class="hover:text-cmyk-cyan transition-colors duration-200">Services</a>
+        <a href="#portfolio" class="hover:text-cmyk-magenta transition-colors duration-200">Portfolio</a>
+        <a href="#estimator" class="hover:text-cmyk-yellow transition-colors duration-200">Cost Estimator</a>
+        <a href="#why-us" class="hover:text-cmyk-cyan transition-colors duration-200">Why Us</a>
+        <a href="#artwork-guide" class="hover:text-cmyk-magenta transition-colors duration-200">Artwork Guide</a>
+        <a href="#contact" class="hover:text-cmyk-yellow transition-colors duration-200">Contact</a>
+      </nav>
+
+      <!-- Desktop CTA Button -->
+      <div class="hidden md:flex items-center">
+        <a href="#estimator"
+          class="relative group inline-flex items-center justify-center p-0.5 overflow-hidden text-sm font-bold text-slate-950 rounded-full bg-gradient-to-br from-cmyk-cyan via-cmyk-magenta to-cmyk-yellow hover:text-white focus:ring-2 focus:outline-none focus:ring-cmyk-cyan/50">
+          <span
+            class="relative px-5 py-2.5 transition-all ease-in duration-75 bg-gradient-to-r from-cmyk-cyan via-cmyk-magenta to-cmyk-yellow rounded-full group-hover:bg-opacity-0 text-slate-950 font-extrabold hover:text-slate-950 group-hover:scale-95 transform transition-transform">
+            Instant Quote
+          </span>
+        </a>
+      </div>
+
+      <!-- Hamburger Button (Mobile) -->
+      <div class="md:hidden">
+        <button id="menuBtn" class="text-slate-300 hover:text-white focus:outline-none p-2" aria-label="Toggle Menu">
+          <i data-lucide="menu" class="w-6 h-6"></i>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- MOBILE MENU DRAWER OVERLAY -->
+  <div id="mobileDrawer"
+    class="fixed inset-0 z-50 bg-slate-950/95 backdrop-blur-xl translate-x-full transition-transform duration-300 ease-in-out md:hidden flex flex-col justify-between p-6">
+    <div>
+      <div class="flex items-center justify-between mb-12">
+        <div class="flex items-center space-x-2">
+          <div class="relative w-6 h-6 flex items-center justify-center">
+            <span class="absolute w-2.5 h-2.5 rounded-full bg-cmyk-cyan top-0 left-0 mix-blend-screen"></span>
+            <span class="absolute w-2.5 h-2.5 rounded-full bg-cmyk-magenta top-0 right-0 mix-blend-screen"></span>
+            <span class="absolute w-2.5 h-2.5 rounded-full bg-cmyk-yellow bottom-0 left-0 mix-blend-screen"></span>
+            <span class="absolute w-2.5 h-2.5 rounded-full bg-white bottom-0 right-0 mix-blend-screen"></span>
+          </div>
+          <span class="text-lg font-bold text-white">Ultimate<span class="text-cmyk-cyan">Prints</span></span>
+        </div>
+        <button id="closeDrawer" class="text-slate-300 hover:text-white p-2">
+          <i data-lucide="x" class="w-6 h-6"></i>
+        </button>
+      </div>
+
+      <nav class="flex flex-col space-y-6 text-xl font-semibold">
+        <a href="#services"
+          class="text-slate-300 hover:text-cmyk-cyan flex items-center space-x-3 transition-colors duration-200">
+          <i data-lucide="printer" class="w-5 h-5"></i>
+          <span>Services</span>
+        </a>
+        <a href="#portfolio"
+          class="text-slate-300 hover:text-cmyk-magenta flex items-center space-x-3 transition-colors duration-200">
+          <i data-lucide="image" class="w-5 h-5"></i>
+          <span>Portfolio</span>
+        </a>
+        <a href="#estimator"
+          class="text-slate-300 hover:text-cmyk-yellow flex items-center space-x-3 transition-colors duration-200">
+          <i data-lucide="calculator" class="w-5 h-5"></i>
+          <span>Cost Estimator</span>
+        </a>
+        <a href="#why-us"
+          class="text-slate-300 hover:text-cmyk-cyan flex items-center space-x-3 transition-colors duration-200">
+          <i data-lucide="award" class="w-5 h-5"></i>
+          <span>Why Us</span>
+        </a>
+        <a href="#artwork-guide"
+          class="text-slate-300 hover:text-cmyk-magenta flex items-center space-x-3 transition-colors duration-200">
+          <i data-lucide="file-check" class="w-5 h-5"></i>
+          <span>Artwork Guide</span>
+        </a>
+        <a href="#contact"
+          class="text-slate-300 hover:text-cmyk-yellow flex items-center space-x-3 transition-colors duration-200">
+          <i data-lucide="mail" class="w-5 h-5"></i>
+          <span>Contact</span>
+        </a>
+      </nav>
+    </div>
+
+    <div class="mt-auto">
+      <a href="#estimator" id="mobileDrawerCTA"
+        class="w-full text-center py-4 bg-gradient-to-r from-cmyk-cyan via-cmyk-magenta to-cmyk-yellow text-slate-950 font-extrabold rounded-xl block hover:scale-[1.02] active:scale-[0.98] transition-transform shadow-glow-cmyk">
+        Instant Quote
+      </a>
+      <p class="text-center text-xs text-slate-500 mt-4">We prefer living in colors.</p>
+    </div>
+  </div>
+
+  <!-- HERO SECTION -->
+  <section
+    class="relative pt-12 pb-24 md:pt-20 md:pb-32 overflow-hidden bg-[linear-gradient(rgba(255,255,255,0.01)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.01)_1px,transparent_1px)] bg-[size:50px_50px]">
+
+    <!-- Hero Glow Accent lines -->
+    <div class="absolute top-[10%] left-0 w-full h-[1px] bg-gradient-to-r from-transparent via-white/10 to-transparent">
+    </div>
+    <div class="absolute top-[60%] left-0 w-full h-[1px] bg-gradient-to-r from-transparent via-white/5 to-transparent">
+    </div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+
+      <!-- Mottos / Badges -->
+      <div
+        class="inline-flex items-center space-x-2 bg-slate-900/80 backdrop-blur-sm border border-white/10 rounded-full px-4 py-1.5 mb-8 hover:border-cmyk-cyan/30 transition-all duration-300">
+        <span class="flex h-2 w-2 relative">
+          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-cmyk-cyan opacity-75"></span>
+          <span class="relative inline-flex rounded-full h-2 w-2 bg-cmyk-cyan"></span>
+        </span>
+        <span class="text-xs md:text-sm font-semibold tracking-wider text-slate-300">
+          Tagline: <span class="italic text-white">"We prefer living in colors."</span>
+        </span>
+      </div>
+
+      <!-- Main Headline -->
+      <h1 class="text-4xl sm:text-5xl lg:text-7xl font-extrabold tracking-tight text-white mb-6 leading-none">
+        Precision Printing & <br class="hidden sm:inline">
+        <span
+          class="text-transparent bg-clip-text bg-gradient-to-r from-cmyk-cyan via-cmyk-magenta to-cmyk-yellow drop-shadow-sm">Visual
+          Branding</span> Brought to Life.
+      </h1>
+
+      <!-- Subheadline -->
+      <p class="max-w-3xl mx-auto text-base sm:text-lg lg:text-xl text-slate-400 mb-10 leading-relaxed">
+        From large-format flex displays and borderless all-over apparel to luxury event souvenirs — we turn your visual
+        identity into high-impact, tangible physical products.
+      </p>
+
+      <!-- Action Buttons -->
+      <div class="flex flex-col sm:flex-row justify-center items-center gap-4 mb-20">
+        <a href="#estimator"
+          class="w-full sm:w-auto px-8 py-4 bg-gradient-to-r from-cmyk-cyan via-cmyk-magenta to-cmyk-yellow text-slate-950 font-extrabold rounded-full text-lg shadow-glow-cmyk hover:scale-105 active:scale-95 transition-all duration-300 text-center">
+          Calculate Print Cost
+        </a>
+        <a href="#services"
+          class="w-full sm:w-auto px-8 py-4 border border-white/20 hover:border-cmyk-cyan text-white hover:text-cmyk-cyan rounded-full text-lg bg-slate-950/40 hover:bg-slate-900/60 transition-all duration-300 text-center flex items-center justify-center space-x-2">
+          <span>View Catalog</span>
+          <i data-lucide="arrow-down" class="w-5 h-5"></i>
+        </a>
+      </div>
+
+      <!-- Trust Badges Grid -->
+      <div class="border-t border-white/10 pt-16">
+        <h3 class="text-sm font-bold tracking-widest text-slate-500 uppercase mb-8">Our Standards & Commitments</h3>
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 max-w-6xl mx-auto">
+
+          <!-- Badge 1 -->
+          <div
+            class="bg-slate-900/40 backdrop-blur-md border border-white/5 p-5 rounded-2xl flex flex-col items-center text-center hover:border-cmyk-cyan/20 transition-all duration-300 group">
+            <div class="p-3 bg-cmyk-cyan/10 text-cmyk-cyan rounded-xl mb-3 group-hover:scale-110 transition-transform">
+              <i data-lucide="zap" class="w-6 h-6"></i>
+            </div>
+            <h4 class="text-white font-bold text-sm tracking-wide">24–48hr Turnaround</h4>
+            <p class="text-xs text-slate-400 mt-1">Express design & production delivery</p>
+          </div>
+
+          <!-- Badge 2 -->
+          <div
+            class="bg-slate-900/40 backdrop-blur-md border border-white/5 p-5 rounded-2xl flex flex-col items-center text-center hover:border-cmyk-magenta/20 transition-all duration-300 group">
+            <div
+              class="p-3 bg-cmyk-magenta/10 text-cmyk-magenta rounded-xl mb-3 group-hover:scale-110 transition-transform">
+              <i data-lucide="aperture" class="w-6 h-6"></i>
+            </div>
+            <h4 class="text-white font-bold text-sm tracking-wide">True CMYK Gamut</h4>
+            <p class="text-xs text-slate-400 mt-1">Calibrated profiles for exact matching</p>
+          </div>
+
+          <!-- Badge 3 -->
+          <div
+            class="bg-slate-900/40 backdrop-blur-md border border-white/5 p-5 rounded-2xl flex flex-col items-center text-center hover:border-cmyk-yellow/20 transition-all duration-300 group">
+            <div
+              class="p-3 bg-cmyk-yellow/10 text-cmyk-yellow rounded-xl mb-3 group-hover:scale-110 transition-transform">
+              <i data-lucide="truck" class="w-6 h-6"></i>
+            </div>
+            <h4 class="text-white font-bold text-sm tracking-wide">Nationwide Delivery</h4>
+            <p class="text-xs text-slate-400 mt-1">Insured & tracked shipping routes</p>
+          </div>
+
+          <!-- Badge 4 -->
+          <div
+            class="bg-slate-900/40 backdrop-blur-md border border-white/5 p-5 rounded-2xl flex flex-col items-center text-center hover:border-white/20 transition-all duration-300 group">
+            <div class="p-3 bg-white/10 text-white rounded-xl mb-3 group-hover:scale-110 transition-transform">
+              <i data-lucide="shield-check" class="w-6 h-6"></i>
+            </div>
+            <h4 class="text-white font-bold text-sm tracking-wide">Pigment Guarantee</h4>
+            <p class="text-xs text-slate-400 mt-1">Weatherproof & UV-protected colors</p>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CORE SERVICES GRID -->
+  <section id="services" class="py-24 bg-slate-900/30 border-y border-white/5 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <h2 class="text-xs md:text-sm font-bold tracking-widest text-cmyk-cyan uppercase mb-3">Capabilities</h2>
+        <p class="text-3xl md:text-5xl font-extrabold text-white mb-4">Core Production Services</p>
+        <div class="h-1 w-20 bg-gradient-to-r from-cmyk-cyan to-cmyk-magenta mx-auto mb-6"></div>
+        <p class="text-slate-400">Equipped with state-of-the-art print hardware, we handle complex finishing, industrial
+          sizing, and custom orders with absolute detail.</p>
+      </div>
+
+      <!-- Services Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <!-- Card 1: Apparel -->
+        <div
+          class="group bg-slate-900/40 backdrop-blur-md border border-white/10 rounded-2xl p-6 hover:border-cmyk-cyan/50 hover:shadow-glow-cyan transition-all duration-300 flex flex-col h-full">
+          <div class="flex items-center justify-between mb-6">
+            <div class="p-4 bg-cmyk-cyan/10 text-cmyk-cyan rounded-xl">
+              <i data-lucide="shirt" class="w-7 h-7"></i>
+            </div>
+            <span class="text-xs font-bold text-cmyk-cyan bg-cmyk-cyan/10 px-3 py-1 rounded-full">HD Quality</span>
+          </div>
+          <h3 class="text-xl font-bold text-white mb-2 group-hover:text-cmyk-cyan transition-colors">Borderless & HD
+            Apparel</h3>
+          <p class="text-slate-400 text-sm leading-relaxed mb-6 flex-grow">
+            All-over dye sublimation, Direct-to-Film (DTF), Direct-to-Garment (DTG), and high-mesh screen printing for
+            sports kits, corporate uniforms, hoodies, and event apparel.
+          </p>
+          <div class="border-t border-white/5 pt-4">
+            <div class="flex flex-wrap gap-2">
+              <span class="text-xs font-semibold bg-slate-800 text-slate-300 px-2.5 py-1 rounded">Dye Sublimation</span>
+              <span class="text-xs font-semibold bg-slate-800 text-slate-300 px-2.5 py-1 rounded">DTF / DTG</span>
+              <span class="text-xs font-semibold bg-slate-800 text-slate-300 px-2.5 py-1 rounded">Mesh Screens</span>
+              <span class="text-xs font-semibold bg-slate-800 text-slate-300 px-2.5 py-1 rounded">Uniforms</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2: Large Format -->
+        <div
+          class="group bg-slate-900/40 backdrop-blur-md border border-white/10 rounded-2xl p-6 hover:border-cmyk-magenta/50 hover:shadow-glow-magenta transition-all duration-300 flex flex-col h-full">
+          <div class="flex items-center justify-between mb-6">
+            <div class="p-4 bg-cmyk-magenta/10 text-cmyk-magenta rounded-xl">
+              <i data-lucide="maximize" class="w-7 h-7"></i>
+            </div>
+            <span
+              class="text-xs font-bold text-cmyk-magenta bg-cmyk-magenta/10 px-3 py-1 rounded-full">Waterproof</span>
+          </div>
+          <h3 class="text-xl font-bold text-white mb-2 group-hover:text-cmyk-magenta transition-colors">Large Format
+            Flex & SAV</h3>
+          <p class="text-slate-400 text-sm leading-relaxed mb-6 flex-grow">
+            Eye-catching outdoor flex banners, high-resolution pull-up rolls, window stickers (one-way vision), floor
+            laminates, and premium vehicle wraps.
+          </p>
+          <div class="border-t border-white/5 pt-4">
+            <div class="flex flex-wrap gap-2">
+              <span class="text-xs font-semibold bg-slate-800 text-slate-300 px-2.5 py-1 rounded">Flex Banners</span>
+              <span class="text-xs font-semibold bg-slate-800 text-slate-300 px-2.5 py-1 rounded">Roll-up Stands</span>
+              <span class="text-xs font-semibold bg-slate-800 text-slate-300 px-2.5 py-1 rounded">One-Way SAV</span>
+              <span class="text-xs font-semibold bg-slate-800 text-slate-300 px-2.5 py-1 rounded">Vehicle Wraps</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3: Souvenirs & Packaging -->
+        <div
+          class="group bg-slate-900/40 backdrop-blur-md border border-white/10 rounded-2xl p-6 hover:border-cmyk-yellow/50 hover:shadow-glow-yellow transition-all duration-300 flex flex-col h-full">
+          <div class="flex items-center justify-between mb-6">
+            <div class="p-4 bg-cmyk-yellow/10 text-cmyk-yellow rounded-xl">
+              <i data-lucide="gift" class="w-7 h-7"></i>
+            </div>
+            <span class="text-xs font-bold text-cmyk-yellow bg-cmyk-yellow/10 px-3 py-1 rounded-full">Bespoke</span>
+          </div>
+          <h3 class="text-xl font-bold text-white mb-2 group-hover:text-cmyk-yellow transition-colors">Bespoke Luxury
+            Souvenirs</h3>
+          <p class="text-slate-400 text-sm leading-relaxed mb-6 flex-grow">
+            Custom rigid paper gift bags, debossed notebooks, luxury corporate diaries, mugs, metal keychains, and elite
+            event packaging solutions.
+          </p>
+          <div class="border-t border-white/5 pt-4">
+            <div class="flex flex-wrap gap-2">
+              <span class="text-xs font-semibold bg-slate-800 text-slate-300 px-2.5 py-1 rounded">Hardboard Bags</span>
+              <span class="text-xs font-semibold bg-slate-800 text-slate-300 px-2.5 py-1 rounded">Foil Debossing</span>
+              <span class="text-xs font-semibold bg-slate-800 text-slate-300 px-2.5 py-1 rounded">Drinkware</span>
+              <span class="text-xs font-semibold bg-slate-800 text-slate-300 px-2.5 py-1 rounded">Diaries</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4: Corporate Stationery -->
+        <div
+          class="group bg-slate-900/40 backdrop-blur-md border border-white/10 rounded-2xl p-6 hover:border-cmyk-cyan/50 hover:shadow-glow-cyan transition-all duration-300 flex flex-col h-full">
+          <div class="flex items-center justify-between mb-6">
+            <div class="p-4 bg-cmyk-cyan/10 text-cmyk-cyan rounded-xl">
+              <i data-lucide="credit-card" class="w-7 h-7"></i>
+            </div>
+            <span class="text-xs font-bold text-cmyk-cyan bg-cmyk-cyan/10 px-3 py-1 rounded-full">Ultra-thick</span>
+          </div>
+          <h3 class="text-xl font-bold text-white mb-2 group-hover:text-cmyk-cyan transition-colors">Corporate Branding
+            & Stationery</h3>
+          <p class="text-slate-400 text-sm leading-relaxed mb-6 flex-grow">
+            Heavyweight business cards (350gsm to 600gsm duplex), glossy/matte laminates, Spot UV accenting,
+            letterheads, flyers, catalogs, and customized plastic ID cards.
+          </p>
+          <div class="border-t border-white/5 pt-4">
+            <div class="flex flex-wrap gap-2">
+              <span class="text-xs font-semibold bg-slate-800 text-slate-300 px-2.5 py-1 rounded">600gsm Duplex</span>
+              <span class="text-xs font-semibold bg-slate-800 text-slate-300 px-2.5 py-1 rounded">Spot UV</span>
+              <span class="text-xs font-semibold bg-slate-800 text-slate-300 px-2.5 py-1 rounded">Gold Foil</span>
+              <span class="text-xs font-semibold bg-slate-800 text-slate-300 px-2.5 py-1 rounded">Letterheads</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 5: UV Flatbed -->
+        <div
+          class="group bg-slate-900/40 backdrop-blur-md border border-white/10 rounded-2xl p-6 hover:border-cmyk-magenta/50 hover:shadow-glow-magenta transition-all duration-300 flex flex-col h-full">
+          <div class="flex items-center justify-between mb-6">
+            <div class="p-4 bg-cmyk-magenta/10 text-cmyk-magenta rounded-xl">
+              <i data-lucide="layers" class="w-7 h-7"></i>
+            </div>
+            <span class="text-xs font-bold text-cmyk-magenta bg-cmyk-magenta/10 px-3 py-1 rounded-full">3D
+              Textured</span>
+          </div>
+          <h3 class="text-xl font-bold text-white mb-2 group-hover:text-cmyk-magenta transition-colors">Direct-to-Object
+            & Awards</h3>
+          <p class="text-slate-400 text-sm leading-relaxed mb-6 flex-grow">
+            Industrial UV flatbed printing direct on wooden, metal, glass, or acrylic trophies, customized plaques,
+            signage boards, and branded merchandise.
+          </p>
+          <div class="border-t border-white/5 pt-4">
+            <div class="flex flex-wrap gap-2">
+              <span class="text-xs font-semibold bg-slate-800 text-slate-300 px-2.5 py-1 rounded">UV Flatbed</span>
+              <span class="text-xs font-semibold bg-slate-800 text-slate-300 px-2.5 py-1 rounded">Acrylic Plaques</span>
+              <span class="text-xs font-semibold bg-slate-800 text-slate-300 px-2.5 py-1 rounded">Wooden Trophies</span>
+              <span class="text-xs font-semibold bg-slate-800 text-slate-300 px-2.5 py-1 rounded">Industrial
+                Branding</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 6: Custom Packaging -->
+        <div
+          class="group bg-slate-900/40 backdrop-blur-md border border-white/10 rounded-2xl p-6 hover:border-cmyk-yellow/50 hover:shadow-glow-yellow transition-all duration-300 flex flex-col h-full">
+          <div class="flex items-center justify-between mb-6">
+            <div class="p-4 bg-cmyk-yellow/10 text-cmyk-yellow rounded-xl">
+              <i data-lucide="box" class="w-7 h-7"></i>
+            </div>
+            <span class="text-xs font-bold text-cmyk-yellow bg-cmyk-yellow/10 px-3 py-1 rounded-full">Retail
+              Ready</span>
+          </div>
+          <h3 class="text-xl font-bold text-white mb-2 group-hover:text-cmyk-yellow transition-colors">Custom Rigid Box
+            Packaging</h3>
+          <p class="text-slate-400 text-sm leading-relaxed mb-6 flex-grow">
+            Bespoke product presentation packaging, magnetic flip boxes, high-durability cardboard product boxes, and
+            decorative sleeves.
+          </p>
+          <div class="border-t border-white/5 pt-4">
+            <div class="flex flex-wrap gap-2">
+              <span class="text-xs font-semibold bg-slate-800 text-slate-300 px-2.5 py-1 rounded">Rigid Boxes</span>
+              <span class="text-xs font-semibold bg-slate-800 text-slate-300 px-2.5 py-1 rounded">Magnetic Flaps</span>
+              <span class="text-xs font-semibold bg-slate-800 text-slate-300 px-2.5 py-1 rounded">Product Sleeves</span>
+              <span class="text-xs font-semibold bg-slate-800 text-slate-300 px-2.5 py-1 rounded">Corrugated
+                Boxes</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- INTERACTIVE QUICK PRICE ESTIMATOR -->
+  <section id="estimator" class="py-24 relative overflow-hidden bg-slate-950">
+    <div
+      class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-cmyk-cyan/5 rounded-full blur-[180px] pointer-events-none -z-10">
+    </div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <h2 class="text-xs md:text-sm font-bold tracking-widest text-cmyk-magenta uppercase mb-3">Calculator</h2>
+        <p class="text-3xl md:text-5xl font-extrabold text-white mb-4">Instant Cost Estimator</p>
+        <div class="h-1 w-20 bg-gradient-to-r from-cmyk-magenta to-cmyk-yellow mx-auto mb-6"></div>
+        <p class="text-slate-400">Configure your order parameters below to calculate a baseline estimate instantly and
+          submit it for custom fulfillment.</p>
+      </div>
+
+      <!-- Estimator Panel -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 max-w-6xl mx-auto items-stretch">
+
+        <!-- Left: Form Input (7 columns) -->
+        <div
+          class="lg:col-span-7 bg-slate-900/40 backdrop-blur-md border border-white/10 p-6 sm:p-8 rounded-3xl flex flex-col justify-between">
+          <div>
+            <h3 class="text-2xl font-bold text-white mb-6 flex items-center space-x-3">
+              <i data-lucide="sliders" class="text-cmyk-cyan w-6 h-6"></i>
+              <span>Customize Order</span>
+            </h3>
+
+            <form id="estimatorForm" class="space-y-6">
+
+              <!-- Service Category -->
+              <div>
+                <label for="serviceCategory" class="block text-sm font-semibold text-slate-300 mb-2">Print
+                  Category</label>
+                <div class="relative">
+                  <select id="serviceCategory"
+                    class="w-full bg-slate-950/80 border border-white/10 rounded-xl px-4 py-3.5 text-white font-medium focus:outline-none focus:border-cmyk-cyan appearance-none cursor-pointer">
+                    <option value="apparel">Borderless & HD Apparel</option>
+                    <option value="large-format">Large Format Flex & SAV</option>
+                    <option value="souvenirs" selected>Bespoke Luxury Souvenirs</option>
+                    <option value="stationery">Corporate Branding & Stationery</option>
+                    <option value="uv-awards">Direct-to-Object & Awards</option>
+                  </select>
+                  <div class="absolute inset-y-0 right-4 flex items-center pointer-events-none text-slate-400">
+                    <i data-lucide="chevron-down" class="w-5 h-5"></i>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Quantity Input with Increment Button -->
+              <div>
+                <label for="quantity" class="block text-sm font-semibold text-slate-300 mb-2">Order Quantity</label>
+                <div class="flex items-center space-x-3">
+                  <button type="button" id="qtyDecrement"
+                    class="bg-slate-950/80 border border-white/10 rounded-xl w-12 h-12 flex items-center justify-center text-white hover:border-cmyk-cyan focus:outline-none font-bold transition-all text-xl">-</button>
+                  <input type="number" id="quantity" min="1" value="50"
+                    class="flex-1 bg-slate-950/80 border border-white/10 rounded-xl py-3.5 text-center text-white font-bold focus:outline-none focus:border-cmyk-cyan text-lg">
+                  <button type="button" id="qtyIncrement"
+                    class="bg-slate-950/80 border border-white/10 rounded-xl w-12 h-12 flex items-center justify-center text-white hover:border-cmyk-cyan focus:outline-none font-bold transition-all text-xl">+</button>
+                </div>
+                <p id="minQtyTip" class="text-xs text-cmyk-yellow mt-2 hidden">Note: Minimum order quantity for
+                  corporate cards/stationery is 100.</p>
+              </div>
+
+              <!-- Add-ons selection (Dynamic visibility container) -->
+              <div>
+                <span class="block text-sm font-semibold text-slate-300 mb-3">Finishing & Options Add-ons</span>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+
+                  <!-- Lamination checkbox -->
+                  <label id="containerLamination"
+                    class="flex items-start p-4 bg-slate-950/50 border border-white/5 hover:border-white/10 rounded-xl cursor-pointer select-none transition-colors">
+                    <div class="flex items-center h-5">
+                      <input type="checkbox" id="addonLamination"
+                        class="w-4 h-4 rounded text-cmyk-cyan bg-slate-950 border-white/20 focus:ring-cmyk-cyan focus:ring-2">
+                    </div>
+                    <div class="ml-3 text-sm">
+                      <span class="font-bold text-white block">Matte/Gloss Lamination</span>
+                      <span class="text-xs text-slate-400">+$0.50 per piece</span>
+                    </div>
+                  </label>
+
+                  <!-- Spot UV checkbox -->
+                  <label id="containerSpotUV"
+                    class="flex items-start p-4 bg-slate-950/50 border border-white/5 hover:border-white/10 rounded-xl cursor-pointer select-none transition-colors">
+                    <div class="flex items-center h-5">
+                      <input type="checkbox" id="addonSpotUV"
+                        class="w-4 h-4 rounded text-cmyk-magenta bg-slate-950 border-white/20 focus:ring-cmyk-magenta focus:ring-2">
+                    </div>
+                    <div class="ml-3 text-sm">
+                      <span class="font-bold text-white block">Premium Spot UV</span>
+                      <span class="text-xs text-slate-400">+$0.75 per piece</span>
+                    </div>
+                  </label>
+
+                  <!-- Ribbon Handles checkbox -->
+                  <label id="containerRibbon"
+                    class="flex items-start p-4 bg-slate-950/50 border border-white/5 hover:border-white/10 rounded-xl cursor-pointer select-none transition-colors">
+                    <div class="flex items-center h-5">
+                      <input type="checkbox" id="addonRibbon"
+                        class="w-4 h-4 rounded text-cmyk-yellow bg-slate-950 border-white/20 focus:ring-cmyk-yellow focus:ring-2">
+                    </div>
+                    <div class="ml-3 text-sm">
+                      <span class="font-bold text-white block">Ribbon Handle & Foil</span>
+                      <span class="text-xs text-slate-400">+$1.20 per piece</span>
+                    </div>
+                  </label>
+
+                  <!-- Express Turnaround checkbox (always available) -->
+                  <label id="containerExpress"
+                    class="flex items-start p-4 bg-slate-950/50 border border-white/5 hover:border-white/10 rounded-xl cursor-pointer select-none transition-colors">
+                    <div class="flex items-center h-5">
+                      <input type="checkbox" id="addonExpress"
+                        class="w-4 h-4 rounded text-cmyk-cyan bg-slate-950 border-white/20 focus:ring-cmyk-cyan focus:ring-2">
+                    </div>
+                    <div class="ml-3 text-sm">
+                      <span class="font-bold text-white block">Express 24-48h Delivery</span>
+                      <span class="text-xs text-slate-400">+25% speed surcharge</span>
+                    </div>
+                  </label>
+
+                </div>
+              </div>
+
+            </form>
+          </div>
+
+          <div class="mt-8 border-t border-white/5 pt-6 text-xs text-slate-400">
+            <span class="font-bold text-slate-300">Volume Discounts Applied Automatically:</span>
+            <ul class="list-disc pl-4 mt-2 space-y-1">
+              <li>Apparel: Up to 35% off. | Souvenirs: Up to 25% off.</li>
+              <li>Stationery: Up to 35% off. | Large Format: Up to 30% off.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Right: Invoice Estimate Breakdown (5 columns) -->
+        <div
+          class="lg:col-span-5 bg-gradient-to-b from-slate-900 to-slate-950 border-2 border-white/15 p-6 sm:p-8 rounded-3xl flex flex-col justify-between relative overflow-hidden shadow-2xl">
+
+          <!-- CMYK top strip on invoice -->
+          <div class="absolute top-0 left-0 right-0 h-1.5 flex">
+            <span class="w-1/4 h-full bg-cmyk-cyan"></span>
+            <span class="w-1/4 h-full bg-cmyk-magenta"></span>
+            <span class="w-1/4 h-full bg-cmyk-yellow"></span>
+            <span class="w-1/4 h-full bg-slate-950"></span>
+          </div>
+
+          <div>
+            <div class="flex justify-between items-center mb-6 border-b border-white/10 pb-4">
+              <span class="text-xs uppercase tracking-widest text-slate-400 font-bold">Estimate Summary</span>
+              <span class="text-xs bg-slate-800 text-cmyk-cyan px-2 py-0.5 rounded font-mono">Calibrated Base</span>
+            </div>
+
+            <!-- Items table -->
+            <div class="space-y-4 text-sm">
+              <div class="flex justify-between">
+                <span class="text-slate-400" id="labelItemType">Bespoke Souvenirs</span>
+                <span class="text-white font-semibold" id="valItemBase">$6.50 / unit</span>
+              </div>
+              <div class="flex justify-between">
+                <span class="text-slate-400">Quantity</span>
+                <span class="text-white font-semibold" id="valItemQty">50 units</span>
+              </div>
+              <div class="flex justify-between border-b border-white/5 pb-4">
+                <span class="text-slate-400">Base Cost Subtotal</span>
+                <span class="text-white font-bold" id="valBaseSubtotal">$325.00</span>
+              </div>
+
+              <!-- Add-ons section -->
+              <div class="space-y-2 border-b border-white/5 pb-4">
+                <span class="text-xs uppercase tracking-wider text-slate-500 font-bold block">Selected Add-ons</span>
+
+                <div id="breakdownLamination" class="flex justify-between text-xs hidden">
+                  <span class="text-slate-400">Lamination Add-on</span>
+                  <span class="text-white font-semibold" id="valLamination">+$0.00</span>
+                </div>
+                <div id="breakdownSpotUV" class="flex justify-between text-xs hidden">
+                  <span class="text-slate-400">Spot UV Highlighting</span>
+                  <span class="text-white font-semibold" id="valSpotUV">+$0.00</span>
+                </div>
+                <div id="breakdownRibbon" class="flex justify-between text-xs hidden">
+                  <span class="text-slate-400">Luxury Ribbon handles</span>
+                  <span class="text-white font-semibold" id="valRibbon">+$0.00</span>
+                </div>
+                <div id="noAddonsText" class="text-xs text-slate-500 italic">No finishing options selected</div>
+              </div>
+
+              <!-- Discount and Subtotal -->
+              <div class="space-y-2 border-b border-white/5 pb-4">
+                <div class="flex justify-between text-xs text-cmyk-cyan font-bold" id="discountContainer">
+                  <span id="labelVolumeDiscount">Volume Discount (10% off)</span>
+                  <span id="valVolumeDiscount">-$32.50</span>
+                </div>
+                <div class="flex justify-between text-xs text-cmyk-magenta font-semibold hidden" id="expressContainer">
+                  <span>Express 24-48h Surcharge (+25%)</span>
+                  <span id="valExpress">+$73.12</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Total price display -->
+          <div class="mt-8">
+            <div class="bg-slate-950/60 border border-white/5 rounded-2xl p-5 mb-6">
+              <div class="text-xs text-slate-400 mb-1">Estimated Grand Total</div>
+              <div class="flex items-baseline justify-between">
+                <span
+                  class="text-3xl sm:text-4xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-cmyk-cyan via-cmyk-magenta to-cmyk-yellow font-mono"
+                  id="priceOutput">$365.62</span>
+                <span class="text-xs text-slate-500 font-bold">USD</span>
+              </div>
+              <p class="text-[10px] text-slate-500 mt-2">*Prices are baseline production estimations. Taxes or specific
+                design fees may vary.</p>
+            </div>
+
+            <!-- CTA Order WhatsApp -->
+            <a href="https://wa.me/+2348148988011" id="whatsappButton" target="_blank"
+              class="w-full flex items-center justify-center space-x-3 py-4 bg-emerald-500 hover:bg-emerald-400 active:bg-emerald-600 text-slate-950 font-bold text-center rounded-2xl transition-all duration-300 hover:shadow-[0_0_20px_rgba(16,185,129,0.3)] select-none">
+              <i data-lucide="message-square-text" class="w-6 h-6"></i>
+              <span class="font-extrabold text-base">Request Quote via WhatsApp</span>
+            </a>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FILTERABLE PORTFOLIO GALLERY -->
+  <section id="portfolio" class="py-24 bg-slate-900/30 border-y border-white/5 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <h2 class="text-xs md:text-sm font-bold tracking-widest text-cmyk-yellow uppercase mb-3">Showcase</h2>
+        <p class="text-3xl md:text-5xl font-extrabold text-white mb-4">Our Creative Production</p>
+        <div class="h-1 w-20 bg-gradient-to-r from-cmyk-yellow to-cmyk-cyan mx-auto mb-6"></div>
+        <p class="text-slate-400">Discover recent branding campaigns, luxury client packages, and large format banner
+          productions completed to CMYK specification.</p>
+      </div>
+
+      <!-- Filters (Vanilla JS dynamic tabs) -->
+      <div class="flex flex-wrap justify-center gap-3 mb-12">
+        <button data-filter="all"
+          class="portfolio-filter-btn px-6 py-2.5 rounded-full text-sm font-bold bg-gradient-to-r from-cmyk-cyan via-cmyk-magenta to-cmyk-yellow text-slate-950 transition-all duration-300 scale-100">
+          All Projects
+        </button>
+        <button data-filter="apparel"
+          class="portfolio-filter-btn px-6 py-2.5 rounded-full text-sm font-bold bg-slate-900 border border-white/10 hover:border-cmyk-cyan text-slate-300 hover:text-white transition-all duration-300">
+          Apparel
+        </button>
+        <button data-filter="large-format"
+          class="portfolio-filter-btn px-6 py-2.5 rounded-full text-sm font-bold bg-slate-900 border border-white/10 hover:border-cmyk-magenta text-slate-300 hover:text-white transition-all duration-300">
+          Large Format
+        </button>
+        <button data-filter="souvenirs"
+          class="portfolio-filter-btn px-6 py-2.5 rounded-full text-sm font-bold bg-slate-900 border border-white/10 hover:border-cmyk-yellow text-slate-300 hover:text-white transition-all duration-300">
+          Souvenirs
+        </button>
+        <button data-filter="branding"
+          class="portfolio-filter-btn px-6 py-2.5 rounded-full text-sm font-bold bg-slate-900 border border-white/10 hover:border-white text-slate-300 hover:text-white transition-all duration-300">
+          Corporate & Stationery
+        </button>
+      </div>
+
+      <!-- Portfolio Grid -->
+      <div id="portfolioGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+
+        <!-- Item 1: Apparel -->
+        <div data-category="apparel"
+          class="portfolio-item group bg-slate-900/40 border border-white/5 rounded-2xl overflow-hidden hover:border-cmyk-cyan/30 transition-all duration-300 flex flex-col">
+          <div class="h-64 overflow-hidden relative bg-slate-950">
+            <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?q=80&w=800&auto=format&fit=crop"
+              alt="Premium Sublimation Hoodies"
+              class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500 opacity-90">
+            <span
+              class="absolute top-4 left-4 bg-cmyk-cyan/20 border border-cmyk-cyan/35 text-cmyk-cyan text-xs font-bold px-3 py-1 rounded-full backdrop-blur-sm">Apparel</span>
+          </div>
+          <div class="p-5 flex-grow">
+            <h4 class="text-lg font-bold text-white group-hover:text-cmyk-cyan transition-colors">HD Dye-Sub Hoodies
+            </h4>
+            <p class="text-xs text-slate-400 mt-2">Borderless all-over corporate print runs on thermal-weave hoodies.
+            </p>
+          </div>
+        </div>
+
+        <!-- Item 2: Large Format -->
+        <div data-category="large-format"
+          class="portfolio-item group bg-slate-900/40 border border-white/5 rounded-2xl overflow-hidden hover:border-cmyk-magenta/30 transition-all duration-300 flex flex-col">
+          <div class="h-64 overflow-hidden relative bg-slate-950">
+            <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?q=80&w=800&auto=format&fit=crop"
+              alt="Event Roll-up Banner Stand"
+              class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500 opacity-90">
+            <span
+              class="absolute top-4 left-4 bg-cmyk-magenta/20 border border-cmyk-magenta/35 text-cmyk-magenta text-xs font-bold px-3 py-1 rounded-full backdrop-blur-sm">Large
+              Format</span>
+          </div>
+          <div class="p-5 flex-grow">
+            <h4 class="text-lg font-bold text-white group-hover:text-cmyk-magenta transition-colors">Conference Pull-Up
+              Banners</h4>
+            <p class="text-xs text-slate-400 mt-2">Durable high-tension roll-up displays calibrated to neutral gamut
+              profiles.</p>
+          </div>
+        </div>
+
+        <!-- Item 3: Souvenirs -->
+        <div data-category="souvenirs"
+          class="portfolio-item group bg-slate-900/40 border border-white/5 rounded-2xl overflow-hidden hover:border-cmyk-yellow/30 transition-all duration-300 flex flex-col">
+          <div class="h-64 overflow-hidden relative bg-slate-950">
+            <img src="https://images.unsplash.com/photo-1513151233558-d860c5398176?q=80&w=800&auto=format&fit=crop"
+              alt="Luxury Debossed Gift Bags"
+              class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500 opacity-90">
+            <span
+              class="absolute top-4 left-4 bg-cmyk-yellow/20 border border-cmyk-yellow/35 text-cmyk-yellow text-xs font-bold px-3 py-1 rounded-full backdrop-blur-sm">Souvenirs</span>
+          </div>
+          <div class="p-5 flex-grow">
+            <h4 class="text-lg font-bold text-white group-hover:text-cmyk-yellow transition-colors">Gold-Debossed
+              Hardboard Bags</h4>
+            <p class="text-xs text-slate-400 mt-2">Matte luxury souvenir packaging featuring custom premium ribbon
+              handles.</p>
+          </div>
+        </div>
+
+        <!-- Item 4: Branding -->
+        <div data-category="branding"
+          class="portfolio-item group bg-slate-900/40 border border-white/5 rounded-2xl overflow-hidden hover:border-white/30 transition-all duration-300 flex flex-col">
+          <div class="h-64 overflow-hidden relative bg-slate-950">
+            <img src="https://images.unsplash.com/photo-1616781296184-180a0684fca8?q=80&w=800&auto=format&fit=crop"
+              alt="Premium Business Cards with Foil"
+              class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500 opacity-90">
+            <span
+              class="absolute top-4 left-4 bg-white/20 border border-white/35 text-white text-xs font-bold px-3 py-1 rounded-full backdrop-blur-sm">Stationery</span>
+          </div>
+          <div class="p-5 flex-grow">
+            <h4 class="text-lg font-bold text-white group-hover:text-white transition-colors">600gsm Spot UV Business
+              Cards</h4>
+            <p class="text-xs text-slate-400 mt-2">Duplex cards with high gloss Spot UV overlays for distinct tactile
+              response.</p>
+          </div>
+        </div>
+
+        <!-- Item 5: Apparel -->
+        <div data-category="apparel"
+          class="portfolio-item group bg-slate-900/40 border border-white/5 rounded-2xl overflow-hidden hover:border-cmyk-cyan/30 transition-all duration-300 flex flex-col">
+          <div class="h-64 overflow-hidden relative bg-slate-950">
+            <img src="https://images.unsplash.com/photo-1562157873-818bc0726f68?q=80&w=800&auto=format&fit=crop"
+              alt="Custom DTF Branded Tees"
+              class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500 opacity-90">
+            <span
+              class="absolute top-4 left-4 bg-cmyk-cyan/20 border border-cmyk-cyan/35 text-cmyk-cyan text-xs font-bold px-3 py-1 rounded-full backdrop-blur-sm">Apparel</span>
+          </div>
+          <div class="p-5 flex-grow">
+            <h4 class="text-lg font-bold text-white group-hover:text-cmyk-cyan transition-colors">Direct-to-Garment
+              Activewear</h4>
+            <p class="text-xs text-slate-400 mt-2">Ultra-fine screen printed athletic clothing with breathable pigment
+              layers.</p>
+          </div>
+        </div>
+
+        <!-- Item 6: Large Format -->
+        <div data-category="large-format"
+          class="portfolio-item group bg-slate-900/40 border border-white/5 rounded-2xl overflow-hidden hover:border-cmyk-magenta/30 transition-all duration-300 flex flex-col">
+          <div class="h-64 overflow-hidden relative bg-slate-950">
+            <img src="https://images.unsplash.com/photo-1612817288484-6f916006741a?q=80&w=800&auto=format&fit=crop"
+              alt="Vehicle Branding Wrap"
+              class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500 opacity-90">
+            <span
+              class="absolute top-4 left-4 bg-cmyk-magenta/20 border border-cmyk-magenta/35 text-cmyk-magenta text-xs font-bold px-3 py-1 rounded-full backdrop-blur-sm">Large
+              Format</span>
+          </div>
+          <div class="p-5 flex-grow">
+            <h4 class="text-lg font-bold text-white group-hover:text-cmyk-magenta transition-colors">Premium SAV Vehicle
+              Wrap</h4>
+            <p class="text-xs text-slate-400 mt-2">Weatherproof vinyl wrap matching CMYK paint profiles on corporate
+              fleet cars.</p>
+          </div>
+        </div>
+
+        <!-- Item 7: Souvenirs -->
+        <div data-category="souvenirs"
+          class="portfolio-item group bg-slate-900/40 border border-white/5 rounded-2xl overflow-hidden hover:border-cmyk-yellow/30 transition-all duration-300 flex flex-col">
+          <div class="h-64 overflow-hidden relative bg-slate-950">
+            <img src="https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?q=80&w=800&auto=format&fit=crop"
+              alt="Custom UV Acrylic Award"
+              class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500 opacity-90">
+            <span
+              class="absolute top-4 left-4 bg-cmyk-yellow/20 border border-cmyk-yellow/35 text-cmyk-yellow text-xs font-bold px-3 py-1 rounded-full backdrop-blur-sm">Souvenirs</span>
+          </div>
+          <div class="p-5 flex-grow">
+            <h4 class="text-lg font-bold text-white group-hover:text-cmyk-yellow transition-colors">3D UV Flatbed
+              Acrylic Plaques</h4>
+            <p class="text-xs text-slate-400 mt-2">Laser-cut thick crystal acrylic awards with textured direct printing.
+            </p>
+          </div>
+        </div>
+
+        <!-- Item 8: Branding -->
+        <div data-category="branding"
+          class="portfolio-item group bg-slate-900/40 border border-white/5 rounded-2xl overflow-hidden hover:border-white/30 transition-all duration-300 flex flex-col">
+          <div class="h-64 overflow-hidden relative bg-slate-950">
+            <img src="https://images.unsplash.com/photo-1586075010923-2dd4570fb338?q=80&w=800&auto=format&fit=crop"
+              alt="Premium Corporate Letterheads"
+              class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500 opacity-90">
+            <span
+              class="absolute top-4 left-4 bg-white/20 border border-white/35 text-white text-xs font-bold px-3 py-1 rounded-full backdrop-blur-sm">Stationery</span>
+          </div>
+          <div class="p-5 flex-grow">
+            <h4 class="text-lg font-bold text-white group-hover:text-white transition-colors">Corporate Letterheads &
+              Envelopes</h4>
+            <p class="text-xs text-slate-400 mt-2">High-texture linen stock letterheads with clean foil stamping
+              details.</p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- TECHNICAL ARTWORK GUIDE FOR CLIENTS -->
+  <section id="artwork-guide" class="py-24 relative overflow-hidden bg-slate-950">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <h2 class="text-xs md:text-sm font-bold tracking-widest text-cmyk-cyan uppercase mb-3">Pre-Press Guide</h2>
+        <p class="text-3xl md:text-5xl font-extrabold text-white mb-4">Print-Ready Preparation</p>
+        <div class="h-1 w-20 bg-gradient-to-r from-cmyk-cyan to-cmyk-yellow mx-auto mb-6"></div>
+        <p class="text-slate-400">To guarantee rapid turnaround and eliminate calibration errors, configure your design
+          exports using our production checklist.</p>
+      </div>
+
+      <!-- Technical Guide Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+
+        <!-- Card 1: CMYK -->
+        <div
+          class="bg-slate-900/30 border border-white/5 rounded-2xl p-6 hover:border-cmyk-cyan/30 transition-all duration-300">
+          <div class="p-3 bg-cmyk-cyan/10 text-cmyk-cyan rounded-xl w-fit mb-6">
+            <i data-lucide="palette" class="w-6 h-6"></i>
+          </div>
+          <h3 class="text-lg font-bold text-white mb-3">1. CMYK Color Space</h3>
+          <p class="text-slate-400 text-sm leading-relaxed">
+            Convert all document profiles from screen-based RGB to true physical <strong
+              class="text-white">CMYK</strong>. This locks color translation directly to our calibration servers.
+          </p>
+        </div>
+
+        <!-- Card 2: Resolution -->
+        <div
+          class="bg-slate-900/30 border border-white/5 rounded-2xl p-6 hover:border-cmyk-magenta/30 transition-all duration-300">
+          <div class="p-3 bg-cmyk-magenta/10 text-cmyk-magenta rounded-xl w-fit mb-6">
+            <i data-lucide="sparkles" class="w-6 h-6"></i>
+          </div>
+          <h3 class="text-lg font-bold text-white mb-3">2. 300 DPI Target</h3>
+          <p class="text-slate-400 text-sm leading-relaxed">
+            Export raster graphics at a minimum of <strong class="text-white">300 DPI</strong> at actual scale. Scaling
+            up low-resolution web elements will lead to visual fuzziness.
+          </p>
+        </div>
+
+        <!-- Card 3: Bleed -->
+        <div
+          class="bg-slate-900/30 border border-white/5 rounded-2xl p-6 hover:border-cmyk-yellow/30 transition-all duration-300">
+          <div class="p-3 bg-cmyk-yellow/10 text-cmyk-yellow rounded-xl w-fit mb-6">
+            <i data-lucide="scissors" class="w-6 h-6"></i>
+          </div>
+          <h3 class="text-lg font-bold text-white mb-3">3. 3mm Bleed Safety</h3>
+          <p class="text-slate-400 text-sm leading-relaxed">
+            Include a <strong class="text-white">3mm bleed margin</strong> around print perimeters. Extend background
+            artwork out to this safety boundary to ensure neat edge cutting.
+          </p>
+        </div>
+
+        <!-- Card 4: Formats -->
+        <div
+          class="bg-slate-900/30 border border-white/5 rounded-2xl p-6 hover:border-white/30 transition-all duration-300">
+          <div class="p-3 bg-white/10 text-white rounded-xl w-fit mb-6">
+            <i data-lucide="file-type-2" class="w-6 h-6"></i>
+          </div>
+          <h3 class="text-lg font-bold text-white mb-3">4. Vector Formats</h3>
+          <p class="text-slate-400 text-sm leading-relaxed">
+            Ensure text layers are outline-converted. Submit files as <strong class="text-white">Vector PDF, Adobe AI,
+              Photoshop PSD, or high-res PNG</strong>.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- WHY US SECTION -->
+  <section id="why-us" class="py-24 bg-slate-900/20 border-y border-white/5 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+
+        <!-- Left Column: Video/Creative Representation (5 cols) -->
+        <div class="lg:col-span-5 relative">
+          <div
+            class="absolute inset-0 bg-gradient-to-r from-cmyk-cyan via-cmyk-magenta to-cmyk-yellow rounded-3xl blur-xl opacity-30">
+          </div>
+
+          <!-- Mock visual print screen box -->
+          <div class="relative bg-slate-950 border border-white/15 p-8 rounded-3xl overflow-hidden shadow-2xl">
+            <div class="flex items-center space-x-2 mb-6">
+              <span class="w-3 h-3 rounded-full bg-cmyk-cyan"></span>
+              <span class="w-3 h-3 rounded-full bg-cmyk-magenta"></span>
+              <span class="w-3 h-3 rounded-full bg-cmyk-yellow"></span>
+            </div>
+
+            <div class="space-y-4">
+              <div class="h-2 w-1/3 bg-slate-800 rounded"></div>
+              <div
+                class="h-32 bg-slate-900 rounded-2xl flex items-center justify-center relative overflow-hidden border border-white/5">
+                <span class="text-xs tracking-wider text-slate-500 font-mono">Calibrating Gamut... 100%</span>
+                <!-- Glowing line moving down -->
+                <span
+                  class="absolute inset-x-0 top-0 h-0.5 bg-gradient-to-r from-cmyk-cyan via-cmyk-magenta to-cmyk-yellow animate-[bounce_3s_infinite]"></span>
+              </div>
+              <div class="flex items-center justify-between">
+                <div class="h-2 w-1/2 bg-slate-800 rounded"></div>
+                <div class="h-6 w-12 bg-cmyk-cyan/15 rounded-full"></div>
+              </div>
+            </div>
+
+            <div class="mt-8 p-4 bg-slate-900/60 rounded-xl border border-white/5 flex items-center space-x-3">
+              <div class="p-2 bg-emerald-500/10 text-emerald-400 rounded-lg">
+                <i data-lucide="check-circle-2" class="w-5 h-5"></i>
+              </div>
+              <div class="text-xs">
+                <p class="font-bold text-white">Spectrophotometer Sync</p>
+                <p class="text-slate-400">Color variance ΔE < 1.0 (Lab space)</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Content (7 cols) -->
+        <div class="lg:col-span-7">
+          <h2 class="text-xs md:text-sm font-bold tracking-widest text-cmyk-magenta uppercase mb-3">Our Equipment</h2>
+          <p class="text-3xl md:text-5xl font-extrabold text-white mb-6">Why Ultimate Prints Beats the Rest</p>
+
+          <div class="space-y-6">
+
+            <!-- Point 1 -->
+            <div class="flex items-start space-x-4">
+              <div class="p-2 bg-cmyk-cyan/10 text-cmyk-cyan rounded-lg mt-1">
+                <i data-lucide="cpu" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h4 class="text-white font-bold">Closed-Loop Density Control</h4>
+                <p class="text-slate-400 text-sm mt-1">
+                  We verify ink thickness continuously, matching cyan, magenta, and yellow pigments dynamically to lock
+                  down design values.
+                </p>
+              </div>
+            </div>
+
+            <!-- Point 2 -->
+            <div class="flex items-start space-x-4">
+              <div class="p-2 bg-cmyk-magenta/10 text-cmyk-magenta rounded-lg mt-1">
+                <i data-lucide="paint-brush" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h4 class="text-white font-bold">Genuine Eco-Solvents & Pigments</h4>
+                <p class="text-slate-400 text-sm mt-1">
+                  We use only certified heavy-duty ink lines that repel water, fight UV fading, and maintain structural
+                  bonding on outdoor vinyl overlays.
+                </p>
+              </div>
+            </div>
+
+            <!-- Point 3 -->
+            <div class="flex items-start space-x-4">
+              <div class="p-2 bg-cmyk-yellow/10 text-cmyk-yellow rounded-lg mt-1">
+                <i data-lucide="layers" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h4 class="text-white font-bold">Premium Heavyweight Stock Standards</h4>
+                <p class="text-slate-400 text-sm mt-1">
+                  From duplexed 600gsm boards for high-prestige business cards to rigid structural hardboards, our
+                  materials convey premium status.
+                </p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FAQS (FAQ) SECTION -->
+  <section class="py-24 relative overflow-hidden bg-slate-950">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <!-- Section Header -->
+      <div class="text-center mb-16">
+        <h2 class="text-xs md:text-sm font-bold tracking-widest text-cmyk-yellow uppercase mb-3">FAQ</h2>
+        <p class="text-3xl md:text-5xl font-extrabold text-white mb-4">Frequently Asked Questions</p>
+        <div class="h-1 w-20 bg-gradient-to-r from-cmyk-yellow to-cmyk-magenta mx-auto mb-6"></div>
+        <p class="text-slate-400">Find answers to common production, shipping, and technical print questions.</p>
+      </div>
+
+      <!-- FAQ Accordions -->
+      <div class="space-y-4">
+
+        <!-- Accordion 1 -->
+        <div class="bg-slate-900/30 border border-white/5 rounded-2xl overflow-hidden">
+          <button
+            class="faq-toggle w-full text-left p-6 flex justify-between items-center hover:bg-slate-900/60 focus:outline-none transition-colors">
+            <span class="font-bold text-white text-base md:text-lg">What is your standard production turnaround
+              time?</span>
+            <i data-lucide="chevron-down"
+              class="w-5 h-5 text-slate-400 transform transition-transform duration-300"></i>
+          </button>
+          <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out bg-slate-900/10">
+            <p class="p-6 pt-0 text-slate-400 text-sm leading-relaxed border-t border-white/5">
+              Our standard production runs complete in 3-5 business days. We offer express 24-48 hour turnaround options
+              on selected items like business stationery, basic apparel batches, and roll-up banners, which you can
+              specify inside our estimator.
+            </p>
+          </div>
+        </div>
+
+        <!-- Accordion 2 -->
+        <div class="bg-slate-900/30 border border-white/5 rounded-2xl overflow-hidden">
+          <button
+            class="faq-toggle w-full text-left p-6 flex justify-between items-center hover:bg-slate-900/60 focus:outline-none transition-colors">
+            <span class="font-bold text-white text-base md:text-lg">Do you check files for errors before
+              printing?</span>
+            <i data-lucide="chevron-down"
+              class="w-5 h-5 text-slate-400 transform transition-transform duration-300"></i>
+          </button>
+          <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out bg-slate-900/10">
+            <p class="p-6 pt-0 text-slate-400 text-sm leading-relaxed border-t border-white/5">
+              Yes. Every order undergoes a basic pre-flight calibration check. If our technicians detect resolution
+              issues, incorrect margins, or files in RGB color space instead of CMYK, we will pause and notify you to
+              avoid visual defects.
+            </p>
+          </div>
+        </div>
+
+        <!-- Accordion 3 -->
+        <div class="bg-slate-900/30 border border-white/5 rounded-2xl overflow-hidden">
+          <button
+            class="faq-toggle w-full text-left p-6 flex justify-between items-center hover:bg-slate-900/60 focus:outline-none transition-colors font-semibold">
+            <span class="font-bold text-white text-base md:text-lg">Can I order custom sizes not listed in the
+              estimator?</span>
+            <i data-lucide="chevron-down"
+              class="w-5 h-5 text-slate-400 transform transition-transform duration-300"></i>
+          </button>
+          <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out bg-slate-900/10">
+            <p class="p-6 pt-0 text-slate-400 text-sm leading-relaxed border-t border-white/5">
+              Absolutely. Our estimator covers standard bulk shapes and packaging styles. For complex structural shapes,
+              custom-sized flatbed plaques, or unique vinyl wrap square footage, click our WhatsApp icon to link
+              directly to a production advisor.
+            </p>
+          </div>
+        </div>
+
+        <!-- Accordion 4 -->
+        <div class="bg-slate-900/30 border border-white/5 rounded-2xl overflow-hidden">
+          <button
+            class="faq-toggle w-full text-left p-6 flex justify-between items-center hover:bg-slate-900/60 focus:outline-none transition-colors">
+            <span class="font-bold text-white text-base md:text-lg">What is your nationwide shipping process?</span>
+            <i data-lucide="chevron-down"
+              class="w-5 h-5 text-slate-400 transform transition-transform duration-300"></i>
+          </button>
+          <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out bg-slate-900/10">
+            <p class="p-6 pt-0 text-slate-400 text-sm leading-relaxed border-t border-white/5">
+              We package orders securely using structural rigid bubblewrap and high-impact corners. Packages are
+              dispatched via insured courier routes with live tracking codes sent to your mobile phone number.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT & CONVERSION SECTION -->
+  <section id="contact" class="py-24 bg-slate-900/30 border-t border-white/5 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+
+        <!-- Left: Address & Contacts (5 columns) -->
+        <div class="lg:col-span-5 flex flex-col justify-between">
+          <div>
+            <h2 class="text-xs md:text-sm font-bold tracking-widest text-cmyk-cyan uppercase mb-3">Get in Touch</h2>
+            <p class="text-3xl md:text-4xl font-extrabold text-white mb-6">Start Your Production Run</p>
+            <p class="text-slate-400 text-sm leading-relaxed mb-8">
+              Visit our primary print workshop or coordinate production details via telephone, email, or live chat. Our
+              managers are ready to verify your designs.
+            </p>
+
+            <div class="space-y-6">
+
+              <!-- Address -->
+              <div class="flex items-start space-x-4">
+                <div class="p-3 bg-slate-950 text-cmyk-cyan rounded-xl border border-white/5">
+                  <i data-lucide="map-pin" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-white text-sm">Production Workshop</h4>
+                  <p class="text-slate-400 text-xs mt-1">12, Adelaja Street, Mokola, Ibadan, Nigeria</p>
+                </div>
+              </div>
+
+              <!-- Phone -->
+              <div class="flex items-start space-x-4">
+                <div class="p-3 bg-slate-950 text-cmyk-magenta rounded-xl border border-white/5">
+                  <i data-lucide="phone" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-white text-sm">Direct Contact</h4>
+                  <p class="text-slate-400 text-xs mt-1">Tel: +234 814 898 8011</p>
+                </div>
+              </div>
+
+              <!-- Email -->
+              <div class="flex items-start space-x-4">
+                <div class="p-3 bg-slate-950 text-cmyk-yellow rounded-xl border border-white/5">
+                  <i data-lucide="mail" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-white text-sm">Production Inbox</h4>
+                  <p class="text-slate-400 text-xs mt-1">inbox@ultimateprints.co / order@ultimateprints.co</p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <div class="mt-12 lg:mt-0 pt-8 border-t border-white/5 text-xs text-slate-500">
+            <p>Production Hours: Monday – Saturday (8:00 AM – 6:00 PM)</p>
+          </div>
+        </div>
+
+        <!-- Right: Map/Workshop mock card (7 columns) -->
+        <div class="lg:col-span-7">
+          <div
+            class="bg-slate-950 border border-white/10 rounded-3xl p-6 relative overflow-hidden shadow-2xl h-full flex flex-col justify-between min-h-[350px]">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="text-xs uppercase text-slate-400 font-bold tracking-wider">Live Support Status</span>
+                <span class="inline-flex items-center space-x-1.5 text-xs text-emerald-400 font-bold">
+                  <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+                  <span>Active Online</span>
+                </span>
+              </div>
+              <h3 class="text-xl font-bold text-white mb-2">Speak to a Print Engineer</h3>
+              <p class="text-slate-400 text-xs mb-6">Submit mockups, clarify paper thicknesses, or negotiate logistics
+                discounts directly.</p>
+            </div>
+
+            <!-- Map Mock / Creative Banner -->
+            <div
+              class="flex-grow rounded-2xl overflow-hidden relative border border-white/5 min-h-[200px] bg-slate-900/60 flex items-center justify-center">
+              <!-- Gradient background -->
+              <div class="absolute inset-0 bg-gradient-to-tr from-slate-950 via-slate-900 to-slate-950 opacity-40">
+              </div>
+
+              <!-- CMYK circles overlapping in background -->
+              <div class="absolute w-48 h-48 bg-cmyk-cyan/5 rounded-full -top-10 -left-10 mix-blend-screen blur-xl">
+              </div>
+              <div
+                class="absolute w-48 h-48 bg-cmyk-magenta/5 rounded-full -bottom-10 -right-10 mix-blend-screen blur-xl">
+              </div>
+
+              <div class="relative text-center p-6">
+                <i data-lucide="help-circle" class="w-10 h-10 mx-auto text-cmyk-cyan mb-4 animate-bounce"></i>
+                <h4 class="font-bold text-white text-sm mb-2">Need a fully custom quote layout?</h4>
+                <p class="text-slate-400 text-xs max-w-sm mx-auto mb-6">Our printing technicians can help configure
+                  specific crop margins and custom vector layers.</p>
+                <a href="#estimator"
+                  class="inline-flex items-center space-x-2 text-xs font-bold text-slate-950 bg-gradient-to-r from-cmyk-cyan via-cmyk-magenta to-cmyk-yellow px-5 py-2.5 rounded-full transition-transform hover:scale-105">
+                  <span>Go to Estimator</span>
+                  <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                </a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-slate-950 border-t border-white/10 py-12 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="flex flex-col md:flex-row justify-between items-center border-b border-white/5 pb-8 mb-8">
+
+        <!-- Logo -->
+        <a href="#" class="flex items-center space-x-2.5 mb-6 md:mb-0">
+          <div class="relative w-6 h-6 flex items-center justify-center">
+            <span class="absolute w-2.5 h-2.5 rounded-full bg-cmyk-cyan top-0 left-0 mix-blend-screen"></span>
+            <span class="absolute w-2.5 h-2.5 rounded-full bg-cmyk-magenta top-0 right-0 mix-blend-screen"></span>
+            <span class="absolute w-2.5 h-2.5 rounded-full bg-cmyk-yellow bottom-0 left-0 mix-blend-screen"></span>
+            <span class="absolute w-2.5 h-2.5 rounded-full bg-white bottom-0 right-0 mix-blend-screen"></span>
+          </div>
+          <span class="text-lg font-extrabold text-white">Ultimate<span class="text-cmyk-cyan">Prints</span></span>
+        </a>
+
+        <!-- Footer Links -->
+        <div class="flex flex-wrap justify-center gap-6 text-sm text-slate-400 font-medium">
+          <a href="#services" class="hover:text-white transition-colors">Services</a>
+          <a href="#portfolio" class="hover:text-white transition-colors">Portfolio</a>
+          <a href="#estimator" class="hover:text-white transition-colors">Estimator</a>
+          <a href="#why-us" class="hover:text-white transition-colors">Why Us</a>
+          <a href="#artwork-guide" class="hover:text-white transition-colors">Artwork Guide</a>
+        </div>
+
+      </div>
+
+      <!-- Bottom Credits -->
+      <div class="flex flex-col md:flex-row justify-between items-center text-xs text-slate-500">
+        <p>&copy; 2026 Ultimate Prints. All Rights Reserved. Production Press & Brand Identity.</p>
+        <p class="mt-4 md:mt-0 flex items-center space-x-1">
+          <span>Designed with pure color calibration</span>
+          <span class="w-1.5 h-1.5 bg-cmyk-cyan rounded-full"></span>
+          <span class="w-1.5 h-1.5 bg-cmyk-magenta rounded-full"></span>
+          <span class="w-1.5 h-1.5 bg-cmyk-yellow rounded-full"></span>
+        </p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP BUTTON (PULSING) -->
+  <a href="https://wa.me/2348148988011" target="_blank"
+    class="fixed bottom-6 right-6 z-50 p-4 bg-emerald-500 text-slate-950 rounded-full shadow-2xl hover:bg-emerald-400 hover:scale-110 active:scale-95 transition-all duration-300 group shadow-emerald-500/20"
+    aria-label="WhatsApp Chat">
+    <!-- Pulse ring -->
+    <span class="absolute inset-0 rounded-full bg-emerald-500 animate-ping opacity-25 group-hover:hidden"></span>
+    <i data-lucide="message-circle" class="w-6 h-6 relative z-10"></i>
+  </a>
+
+
+  <!-- ==================== VANILLA JAVASCRIPT ENGINE ==================== -->
+  <script>
+
+    // ----------------------------------------------------
+    // 1. Mobile Drawer Navigation
+    // ----------------------------------------------------
+    const menuBtn = document.getElementById('menuBtn');
+    const closeDrawerBtn = document.getElementById('closeDrawer');
+    const mobileDrawer = document.getElementById('mobileDrawer');
+    const drawerLinks = mobileDrawer.querySelectorAll('nav a');
+    const drawerCTA = document.getElementById('mobileDrawerCTA');
+
+    const toggleDrawer = (isOpen) => {
+      if (isOpen) {
+        mobileDrawer.classList.remove('translate-x-full');
+      } else {
+        mobileDrawer.classList.add('translate-x-full');
+      }
+    };
+
+    menuBtn.addEventListener('click', () => toggleDrawer(true));
+    closeDrawerBtn.addEventListener('click', () => toggleDrawer(false));
+
+    // Close drawer when clicking menu items or CTA
+    drawerLinks.forEach(link => {
+      link.addEventListener('click', () => toggleDrawer(false));
+    });
+    drawerCTA.addEventListener('click', () => toggleDrawer(false));
+
+
+    // ----------------------------------------------------
+    // 2. Portfolio Filter System
+    // ----------------------------------------------------
+    const filterButtons = document.querySelectorAll('.portfolio-filter-btn');
+    const portfolioItems = document.querySelectorAll('.portfolio-item');
+
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        // Toggle Active Classes on Filter buttons
+        filterButtons.forEach(b => {
+          b.className = 'portfolio-filter-btn px-6 py-2.5 rounded-full text-sm font-bold bg-slate-900 border border-white/10 hover:border-white text-slate-300 hover:text-white transition-all duration-300';
+        });
+
+        // Set clicked button to active state based on index/gradient
+        btn.className = 'portfolio-filter-btn px-6 py-2.5 rounded-full text-sm font-bold bg-gradient-to-r from-cmyk-cyan via-cmyk-magenta to-cmyk-yellow text-slate-950 transition-all duration-300 scale-100';
+
+        const filterValue = btn.getAttribute('data-filter');
+
+        // Apply grid filter
+        portfolioItems.forEach(item => {
+          const itemCategory = item.getAttribute('data-category');
+
+          if (filterValue === 'all' || itemCategory === filterValue) {
+            item.style.display = 'flex';
+            setTimeout(() => {
+              item.style.opacity = '1';
+              item.style.transform = 'scale(1)';
+            }, 50);
+          } else {
+            item.style.opacity = '0';
+            item.style.transform = 'scale(0.95)';
+            setTimeout(() => {
+              item.style.display = 'none';
+            }, 150);
+          }
+        });
+      });
+    });
+
+
+    // ----------------------------------------------------
+    // 3. Dynamic Cost Estimator Math Engine
+    // ----------------------------------------------------
+    const serviceCategory = document.getElementById('serviceCategory');
+    const quantityInput = document.getElementById('quantity');
+    const qtyDecrement = document.getElementById('qtyDecrement');
+    const qtyIncrement = document.getElementById('qtyIncrement');
+    const minQtyTip = document.getElementById('minQtyTip');
+
+    // Addons checkboxes
+    const addonLamination = document.getElementById('addonLamination');
+    const addonSpotUV = document.getElementById('addonSpotUV');
+    const addonRibbon = document.getElementById('addonRibbon');
+    const addonExpress = document.getElementById('addonExpress');
+
+    // Form containers for dynamic toggle
+    const containerLamination = document.getElementById('containerLamination');
+    const containerSpotUV = document.getElementById('containerSpotUV');
+    const containerRibbon = document.getElementById('containerRibbon');
+
+    // Breakdown Elements
+    const labelItemType = document.getElementById('labelItemType');
+    const valItemBase = document.getElementById('valItemBase');
+    const valItemQty = document.getElementById('valItemQty');
+    const valBaseSubtotal = document.getElementById('valBaseSubtotal');
+
+    const breakdownLamination = document.getElementById('breakdownLamination');
+    const valLamination = document.getElementById('valLamination');
+
+    const breakdownSpotUV = document.getElementById('breakdownSpotUV');
+    const valSpotUV = document.getElementById('valSpotUV');
+
+    const breakdownRibbon = document.getElementById('breakdownRibbon');
+    const valRibbon = document.getElementById('valRibbon');
+
+    const noAddonsText = document.getElementById('noAddonsText');
+
+    const discountContainer = document.getElementById('discountContainer');
+    const labelVolumeDiscount = document.getElementById('labelVolumeDiscount');
+    const valVolumeDiscount = document.getElementById('valVolumeDiscount');
+
+    const expressContainer = document.getElementById('expressContainer');
+    const valExpress = document.getElementById('valExpress');
+
+    const priceOutput = document.getElementById('priceOutput');
+    const whatsappButton = document.getElementById('whatsappButton');
+
+    // Product pricing config arrays
+    const PRICING_CONFIG = {
+      apparel: {
+        name: "HD Borderless Apparel",
+        basePrice: 12.00,
+        getVolumeDiscount: (qty) => {
+          if (qty >= 500) return { percent: 35, rate: 0.35 };
+          if (qty >= 100) return { percent: 20, rate: 0.20 };
+          if (qty >= 50) return { percent: 10, rate: 0.10 };
+          return { percent: 0, rate: 0 };
+        }
+      },
+      'large-format': {
+        name: "Large Format & SAV",
+        basePrice: 18.00, // Per sqm / pullup stand average
+        getVolumeDiscount: (qty) => {
+          if (qty >= 100) return { percent: 30, rate: 0.30 };
+          if (qty >= 50) return { percent: 20, rate: 0.20 };
+          if (qty >= 20) return { percent: 10, rate: 0.10 };
+          return { percent: 0, rate: 0 };
+        }
+      },
+      souvenirs: {
+        name: "Luxury Souvenirs",
+        basePrice: 6.50,
+        getVolumeDiscount: (qty) => {
+          if (qty >= 500) return { percent: 25, rate: 0.25 };
+          if (qty >= 100) return { percent: 15, rate: 0.15 };
+          return { percent: 0, rate: 0 };
+        }
+      },
+      stationery: {
+        name: "Branding & Stationery",
+        basePrice: 0.20, // Business cards
+        getVolumeDiscount: (qty) => {
+          if (qty >= 1000) return { percent: 35, rate: 0.35 };
+          if (qty >= 500) return { percent: 20, rate: 0.20 };
+          if (qty >= 250) return { percent: 10, rate: 0.10 };
+          return { percent: 0, rate: 0 };
+        }
+      },
+      'uv-awards': {
+        name: "UV Objects & Awards",
+        basePrice: 25.00,
+        getVolumeDiscount: (qty) => {
+          if (qty >= 100) return { percent: 30, rate: 0.30 };
+          if (qty >= 30) return { percent: 20, rate: 0.20 };
+          if (qty >= 10) return { percent: 10, rate: 0.10 };
+          return { percent: 0, rate: 0 };
+        }
+      }
+    };
+
+    // Trigger update on category selection shift
+    const adjustAvailableAddons = (category) => {
+      // Hide all checkboxes by default
+      containerLamination.style.display = 'none';
+      containerSpotUV.style.display = 'none';
+      containerRibbon.style.display = 'none';
+
+      // Reset checked values to false if they are hidden
+      if (category !== 'large-format' && category !== 'stationery') {
+        addonLamination.checked = false;
+      } else {
+        containerLamination.style.display = 'flex';
+      }
+
+      if (category !== 'stationery' && category !== 'souvenirs') {
+        addonSpotUV.checked = false;
+      } else {
+        containerSpotUV.style.display = 'flex';
+      }
+
+      if (category !== 'souvenirs') {
+        addonRibbon.checked = false;
+      } else {
+        containerRibbon.style.display = 'flex';
+      }
+    };
+
+    const calculateCost = () => {
+      const category = serviceCategory.value;
+      const config = PRICING_CONFIG[category];
+
+      // Enforce business card / stationery minimum order
+      let qty = parseInt(quantityInput.value) || 0;
+      if (category === 'stationery') {
+        minQtyTip.classList.remove('hidden');
+        if (qty < 100) {
+          qty = 100;
+          quantityInput.value = 100;
+        }
+      } else {
+        minQtyTip.classList.add('hidden');
+      }
+
+      // 1. Calculate Base Total
+      const itemBasePrice = config.basePrice;
+      const baseSubtotal = itemBasePrice * qty;
+
+      // Update basic invoice text fields
+      labelItemType.innerText = config.name;
+      valItemBase.innerText = `$${itemBasePrice.toFixed(2)} / unit`;
+      valItemQty.innerText = `${qty} units`;
+      valBaseSubtotal.innerText = `$${baseSubtotal.toFixed(2)}`;
+
+      // 2. Add-ons calculations
+      let laminationCost = 0;
+      let spotUVCost = 0;
+      let ribbonCost = 0;
+      let hasAddons = false;
+
+      if (addonLamination.checked) {
+        laminationCost = 0.50 * qty;
+        breakdownLamination.classList.remove('hidden');
+        valLamination.innerText = `+$${laminationCost.toFixed(2)}`;
+        hasAddons = true;
+      } else {
+        breakdownLamination.classList.add('hidden');
+      }
+
+      if (addonSpotUV.checked) {
+        spotUVCost = 0.75 * qty;
+        breakdownSpotUV.classList.remove('hidden');
+        valSpotUV.innerText = `+$${spotUVCost.toFixed(2)}`;
+        hasAddons = true;
+      } else {
+        breakdownSpotUV.classList.add('hidden');
+      }
+
+      if (addonRibbon.checked) {
+        ribbonCost = 1.20 * qty;
+        breakdownRibbon.classList.remove('hidden');
+        valRibbon.innerText = `+$${ribbonCost.toFixed(2)}`;
+        hasAddons = true;
+      } else {
+        breakdownRibbon.classList.add('hidden');
+      }
+
+      if (hasAddons) {
+        noAddonsText.classList.add('hidden');
+      } else {
+        noAddonsText.classList.remove('hidden');
+      }
+
+      const totalAddons = laminationCost + spotUVCost + ribbonCost;
+      const subtotalWithAddons = baseSubtotal + totalAddons;
+
+      // 3. Discount calculations
+      const discountConfig = config.getVolumeDiscount(qty);
+      let volumeDiscountVal = 0;
+      if (discountConfig.percent > 0) {
+        volumeDiscountVal = baseSubtotal * discountConfig.rate; // discount is calculated on raw base print run
+        discountContainer.classList.remove('hidden');
+        labelVolumeDiscount.innerText = `Volume Discount (${discountConfig.percent}% off)`;
+        valVolumeDiscount.innerText = `-$${volumeDiscountVal.toFixed(2)}`;
+      } else {
+        discountContainer.classList.add('hidden');
+      }
+
+      let runSubtotal = subtotalWithAddons - volumeDiscountVal;
+
+      // 4. Express Turnaround Markup
+      let expressMarkup = 0;
+      if (addonExpress.checked) {
+        expressMarkup = runSubtotal * 0.25;
+        expressContainer.classList.remove('hidden');
+        valExpress.innerText = `+$${expressMarkup.toFixed(2)}`;
+      } else {
+        expressContainer.classList.add('hidden');
+      }
+
+      const grandTotal = runSubtotal + expressMarkup;
+
+      // 5. Update HTML Output
+      priceOutput.innerText = `$${grandTotal.toFixed(2)}`;
+
+      // 6. Update WhatsApp Link
+      buildWhatsAppLink(config.name, qty, itemBasePrice, laminationCost, spotUVCost, ribbonCost, discountConfig.percent, volumeDiscountVal, addonExpress.checked, expressMarkup, grandTotal);
+    };
+
+    const buildWhatsAppLink = (serviceName, qty, baseRate, lamFee, uvFee, ribFee, discPct, discVal, isExpress, expVal, grandTotal) => {
+      const phoneNumber = "2348148988011"; // Replace with client's actual production desk phone
+
+      let message = `Hello Ultimate Prints!\n\n`;
+      message += `I'd like to get an official quote for the following print order:\n\n`;
+      message += `• *Service:* ${serviceName}\n`;
+      message += `• *Quantity:* ${qty} units\n`;
+      message += `• *Base Rate:* $${baseRate.toFixed(2)} per unit\n`;
+
+      let hasAddons = false;
+      if (lamFee > 0 || uvFee > 0 || ribFee > 0) {
+        message += `• *Finishing Add-ons:* \n`;
+        if (lamFee > 0) message += `   - Matte/Gloss Lamination (+$${lamFee.toFixed(2)})\n`;
+        if (uvFee > 0) message += `   - Premium Spot UV (+$${uvFee.toFixed(2)})\n`;
+        if (ribFee > 0) message += `   - Luxury Ribbon handles (+$${ribFee.toFixed(2)})\n`;
+      }
+
+      if (discPct > 0) {
+        message += `• *Volume Discount:* ${discPct}% off (-$${discVal.toFixed(2)})\n`;
+      }
+
+      if (isExpress) {
+        message += `• *Production speed:* Express 24-48 hours (+25% speed fee: +$${expVal.toFixed(2)})\n`;
+      } else {
+        message += `• *Production speed:* Standard (3-5 business days)\n`;
+      }
+
+      message += `\n*Estimated Grand Total:* $${grandTotal.toFixed(2)} USD\n\n`;
+      message += `Please confirm availability and pre-flight parameters for my artwork files.`;
+
+      const encodedMessage = encodeURIComponent(message);
+      whatsappButton.href = `https://wa.me/${phoneNumber}?text=${encodedMessage}`;
+    };
+
+    // Increments & Decrements hooks
+    qtyIncrement.addEventListener('click', () => {
+      const current = parseInt(quantityInput.value) || 0;
+      quantityInput.value = current + 25; // convenient steps of 25 units
+      calculateCost();
+    });
+
+    qtyDecrement.addEventListener('click', () => {
+      const current = parseInt(quantityInput.value) || 0;
+      const step = serviceCategory.value === 'stationery' ? 100 : 1;
+      if (current > step) {
+        quantityInput.value = current - 25 > step ? current - 25 : step;
+      }
+      calculateCost();
+    });
+
+    // Form Event Listeners
+    serviceCategory.addEventListener('change', (e) => {
+      adjustAvailableAddons(e.target.value);
+
+      // Reset defaults based on category
+      if (e.target.value === 'stationery') {
+        quantityInput.value = 250;
+      } else if (e.target.value === 'uv-awards') {
+        quantityInput.value = 10;
+      } else {
+        quantityInput.value = 50;
+      }
+
+      calculateCost();
+    });
+
+    quantityInput.addEventListener('input', calculateCost);
+    addonLamination.addEventListener('change', calculateCost);
+    addonSpotUV.addEventListener('change', calculateCost);
+    addonRibbon.addEventListener('change', calculateCost);
+    addonExpress.addEventListener('change', calculateCost);
+
+
+    // ----------------------------------------------------
+    // 4. FAQ Accordion System
+    // ----------------------------------------------------
+    const faqToggles = document.querySelectorAll('.faq-toggle');
+
+    faqToggles.forEach(toggle => {
+      toggle.addEventListener('click', () => {
+        const content = toggle.nextElementSibling;
+        const icon = toggle.querySelector('[data-lucide="chevron-down"]');
+
+        // Toggle Active
+        if (content.style.maxHeight && content.style.maxHeight !== '0px') {
+          content.style.maxHeight = '0px';
+          icon.style.transform = 'rotate(0deg)';
+        } else {
+          // Close other open accordions
+          document.querySelectorAll('.faq-content').forEach(c => {
+            c.style.maxHeight = '0px';
+            const otherIcon = c.previousElementSibling.querySelector('[data-lucide="chevron-down"]');
+            if (otherIcon) otherIcon.style.transform = 'rotate(0deg)';
+          });
+
+          content.style.maxHeight = content.scrollHeight + 'px';
+          icon.style.transform = 'rotate(180deg)';
+        }
+      });
+    });
+
+
+    // ----------------------------------------------------
+    // 5. Initial Bootstrapping
+    // ----------------------------------------------------
+    window.addEventListener('DOMContentLoaded', () => {
+      // Instatiate Icons
+      lucide.createIcons();
+
+      // Calculate first layout state
+      adjustAvailableAddons(serviceCategory.value);
+      calculateCost();
+    });
+
+  </script>
+</body>
+
+</html>
